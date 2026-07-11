@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info
+*.egg
+build/
+dist/
+wheels/
+
+# 虚拟环境
+.venv
+venv/
+
+# 环境变量（包含 API Key）
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
